@@ -3,22 +3,81 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plain HTML/CSS/JS — GarraCode Cloud Test</title>
+    <title>SanaStudio Wellness — Pilates, Sauna &amp; Recovery Club</title>
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <main class="card">
-      <p class="eyebrow">GarraCode Cloud · Direct Publish (Zero BuildKit)</p>
-      <h1>Plain HTML5 / CSS3 / Vanilla JS</h1>
-      <p class="muted">
-        Repository ini tidak memiliki <code>package.json</code>. Worker GarraCode mempublikasikan folder situs secara langsung dalam hitungan detik tanpa container Docker build.
-      </p>
-      <div class="actions">
-        <button id="ping-btn" type="button">Uji Interaksi JS</button>
-        <a href="/about">Halaman /about →</a>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand"><span class="badge">SS</span> SanaStudio Wellness</div>
+        <nav class="nav">
+          <a href="/">Kelas Harian</a>
+          <a href="/about">Fasilitas (/about)</a>
+        </nav>
       </div>
-      <p id="status" class="status">Siap diuji.</p>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">HTML5 / CSS3 / JS Direct Publish · Boutique Wellness</span>
+          <h1 class="stagger">Keseimbangan gerak, napas, dan <span class="accent">pemulihan fisik.</span></h1>
+          <p class="muted stagger">
+            Studio Reformer Pilates, Contrast Therapy (Sauna 85°C + Ice Bath 4°C), dan Mobility Coaching di Jakarta Selatan.
+          </p>
+          <div class="actions stagger">
+            <button id="book-btn" type="button" class="btn-primary">Pesan Trial Class →</button>
+            <a href="/about" class="btn-secondary">Lihat Fasilitas</a>
+          </div>
+          <p id="status" class="status">Kuota sesi sore masih tersedia (4 slot).</p>
+        </div>
+
+        <div class="panel stagger">
+          <div class="panel-head">
+            <span>RECOVERY RHYTHM WAVE</span>
+            <span class="live">OPEN TODAY</span>
+          </div>
+          <svg viewBox="0 0 380 155" class="wave" aria-label="Gelombang ritme pemulihan fisik">
+            <path class="draw-line" d="M 15 110 C 65 25, 115 25, 165 95 C 215 150, 265 30, 365 65" fill="none" stroke="rgba(251,191,36,0.45)" stroke-width="2" />
+            <path class="wave-beam" d="M 15 110 C 65 25, 115 25, 165 95 C 215 150, 265 30, 365 65" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" />
+            <line x1="15" y1="138" x2="365" y2="138" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 4" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="panel section-gap">
+        <div class="schedule-head">
+          <div>
+            <span class="eyebrow">JADWAL STUDIO HARI INI</span>
+            <h2 style="margin: 6px 0 0;">Pilih Program Latihan</h2>
+          </div>
+          <div class="filters">
+            <button type="button" class="chip active" data-program="Semua">Semua</button>
+            <button type="button" class="chip" data-program="Pilates">Pilates</button>
+            <button type="button" class="chip" data-program="Recovery">Recovery</button>
+          </div>
+        </div>
+        <div class="cards">
+          <article class="card" data-category="Pilates">
+            <span class="eyebrow">08:00 WIB · 50 MNT</span>
+            <h3>Reformer Core Precision</h3>
+            <p class="muted">Coach Nadia · Studio A</p>
+          </article>
+          <article class="card" data-category="Recovery">
+            <span class="eyebrow">17:30 WIB · 45 MNT</span>
+            <h3>Infrared Sauna &amp; Cold Plunge</h3>
+            <p class="muted">Contrast Hydro Suite · 4°C</p>
+          </article>
+          <article class="card" data-category="Pilates">
+            <span class="eyebrow">19:00 WIB · 55 MNT</span>
+            <h3>Evening Spine Mobility</h3>
+            <p class="muted">Coach Bima · Studio B</p>
+          </article>
+        </div>
+      </section>
     </main>
-    <script src="/app.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script type="module" src="/app.js"></script>
   </body>
 </html>
